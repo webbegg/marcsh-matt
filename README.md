@@ -64,4 +64,4 @@ If a command name is taken by marcsh or the engine, marcsh lists it as `/marcsh-
 
 ## License
 
-The skills in `skills/` are © 2026 Matt Pocock, MIT. See [NOTICE.md](NOTICE.md) and [LICENSES/mattpocock-skills-MIT.txt](LICENSES/mattpocock-skills-MIT.txt).
+The pack is MIT, see [LICENSE](LICENSE). The skills in `skills/` are © 2026 Matt Pocock, MIT. See [NOTICE.md](NOTICE.md) and [LICENSES/mattpocock-skills-MIT.txt](LICENSES/mattpocock-skills-MIT.txt).
